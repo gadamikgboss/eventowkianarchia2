@@ -1,0 +1,1244 @@
+gui:
+  items:
+    '0':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: ELYTRA
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Wzmocniona elytra","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_purple","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot zdobyty podczas","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Wielkanocnego
+          Wydarzenia 2025","italic":false,"color":"white"},{"text":"!","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Po
+          naładowaniu elytry do ","italic":false,"color":"gray"},{"text":"100%","italic":false,"color":"white"},{"text":",
+          zyskujesz","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"potężną
+          moc","italic":false,"color":"red"},{"text":", która przy uderzeniu w ziemię","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"uwolni
+          się, oddziałując na pobliskich graczy!","italic":false,"color":"gray"}]}'
+        custom-model-data: 42421
+        enchants:
+          minecraft:unbreaking: 10
+        attribute-modifiers: {}
+        ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ATTRIBUTES
+          - HIDE_ADDITIONAL_TOOLTIP
+    '1':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: FISHING_ROD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Wędka surferka","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"aqua","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot z:","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"eventu
+          wakacyjnego (2023)","italic":false,"color":"white"}]}'
+          - '""'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Ta
+          ","italic":false,"color":"gray"},{"text":"niezwykła ","italic":false,"color":"green"},{"text":"wędka
+          zapewnia ci","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"zdumiewająca
+          zdolność przyciąania się","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"do
+          ","italic":false,"color":"gray"},{"text":"bloków ","italic":false,"color":"aqua"},{"text":"i
+          ","italic":false,"color":"gray"},{"text":"graczy","italic":false,"color":"light_purple"},{"text":",
+          tworząc zupełnie","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"nowe
+          możliwości eksploracji i walki!","italic":false,"color":"gray"}]}'
+        custom-model-data: 1
+        enchants:
+          minecraft:fortune: 10
+        attribute-modifiers: {}
+        ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ATTRIBUTES
+          - HIDE_ADDITIONAL_TOOLTIP
+    '2':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: FISHING_ROD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Wędka nielota","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_purple","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Wędka
+          nielota była do zdobycia","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"w
+          ","italic":false,"color":"gray"},{"text":"2024 roku ","italic":false,"color":"white"},{"text":"podczas
+          ","italic":false,"color":"gray"},{"text":"dnia dziecka","italic":false,"color":"green"}]}'
+          - '""'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Po
+          złapaniu gracza na haczyk","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"nie
+          może on odlecieć ","italic":false,"color":"gray"},{"text":"elytrą!","italic":false,"color":"light_purple"}]}'
+        custom-model-data: 2
+        ItemFlags:
+          - HIDE_UNBREAKABLE
+        Unbreakable: true
+        Damage: 4
+    '3':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: NETHERITE_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Smoczy miecz","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"light_purple","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[{"text":"Dodatkowe obrażenia 0%","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"red","bold":false}]}'
+          - '{"text":"","extra":[{"text":"Posiada on możliwość strzelania","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+          - '{"text":"","extra":[{"text":"perłami kresu","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"light_purple","bold":false},{"text":"!","italic":false,"color":"gray"}]}'
+        custom-model-data: 1
+        enchants:
+          minecraft:fire_aspect: 2
+          minecraft:sharpness: 6
+        ItemFlags:
+          - HIDE_ADDITIONAL_TOOLTIP
+    '4':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: RABBIT_FOOT
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Sakiewka dropu","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"green","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Posiadając
+          ten przedmiot w","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"ekwipunku
+          po ","italic":false,"color":"gray"},{"text":"zabiciu ","italic":false,"color":"red"},{"text":"dowolnego","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"gracza
+          ","italic":false,"color":"white"},{"text":"jego przedmioty trafiają","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"do
+          twojej ","italic":false,"color":"gray"},{"text":"sakiewki","italic":false,"color":"green"},{"text":"!","italic":false,"color":"gray"}]}'
+          - '""'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Kliknij
+          PRAWYM, aby otworzyć sakiewkę!","italic":false,"color":"yellow"}]}'
+        custom-model-data: 1
+    '5':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: PINK_DYE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Wata cukrowa","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"aqua","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot zdobyty podczas","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"wydarzenia
+          cyrkowego 2025","italic":false,"color":"white"},{"text":"!","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Po
+          użyciu rozpoczyna ","italic":false,"color":"gray"},{"text":"naprawę","italic":false,"color":"light_purple"},{"text":"
+          jednego","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"z
+          elementów twojej zbroi do ","italic":false,"color":"gray"},{"text":"pełnej
+          trwałości","italic":false,"color":"green"},{"text":".","italic":false,"color":"gray"}]}'
+        custom-model-data: 1
+        enchants:
+          minecraft:unbreaking: 11
+        attribute-modifiers: {}
+        ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ATTRIBUTES
+          - HIDE_ADDITIONAL_TOOLTIP
+    '6':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: BOW
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Hydro Trójząb","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_aqua","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot zdobyty podczas","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"wydarzenia
+          wakacyjnego 2025","italic":false,"color":"white"},{"text":"!","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Po
+          rzuceniu trójzębem w miejsce","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"uderzenia
+          ","italic":false,"color":"gray"},{"text":"uderza piorun","italic":false,"color":"aqua"},{"text":",
+          który","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"zadaje
+          obrażenia i odpycha","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"pobliskich
+          przeciwników!","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Klikając
+          ","italic":false,"color":"gray"},{"text":"SHIFT ","italic":false,"color":"white"},{"text":"możesz
+          się","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"wystrzelić
+          w dowolnym miejscu!","italic":false,"color":"gray"}]}'
+        custom-model-data: 6000
+        enchants:
+          minecraft:infinity: 1
+          minecraft:loyalty: 1
+          minecraft:piercing: 3
+          minecraft:unbreaking: 15
+        attribute-modifiers: {}
+        ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ATTRIBUTES
+          - HIDE_ADDITIONAL_TOOLTIP
+    '7':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: BLAZE_ROD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Wyrzutnia Hydro Klatki","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_aqua","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot zdobyty podczas","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"wydarzenia
+          wakacyjnego 2025","italic":false,"color":"white"},{"text":"!","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Po
+          użyciu wystrzeliwuje pocisk, który","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"tworzy
+          ","italic":false,"color":"gray"},{"text":"wodną klatkę","italic":false,"color":"dark_aqua"},{"text":"
+          uwięziającą","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"przeciwników
+          w miejscu!","italic":false,"color":"gray"}]}'
+        custom-model-data: 2
+        enchants:
+          minecraft:unbreaking: 10
+        attribute-modifiers: {}
+        ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ATTRIBUTES
+          - HIDE_ADDITIONAL_TOOLTIP
+    '8':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: IRON_AXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Boski topór","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"aqua","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot z:","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"specjalnego
+          wydarzenia (2025)","italic":false,"color":"white"}]}'
+          - '{"text":"","extra":[{"text":"","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Po
+          ","italic":false,"color":"gray"},{"text":"kliknięciu ","italic":false,"color":"white"},{"text":"prawym
+          przyciskiem","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"aktywujesz
+          ","italic":false,"color":"gray"},{"text":"potężna fale uderzeniową","italic":false,"color":"yellow"},{"text":"","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"która
+          zapewnia Tobie ","italic":false,"color":"gray"},{"text":"nieśmiertelność","italic":false,"color":"red"},{"text":"!","italic":false,"color":"gray"}]}'
+        custom-model-data: 3462232
+        enchants:
+          minecraft:unbreaking: 10
+        attribute-modifiers: {}
+        ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_ADDITIONAL_TOOLTIP
+        Unbreakable: true
+        Damage: 1
+    '9':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: FIRE_CHARGE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Bombarda maxima","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_purple","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Po
+          wystrzeleniu wybucha w okolicy","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"i
+          niszczy każdy możliwy blok oprócz","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"skały
+          macierzystej","italic":false,"color":"white"},{"text":"!","italic":false,"color":"gray"}]}'
+        custom-model-data: 1
+        attribute-modifiers: {}
+        ItemFlags:
+          - HIDE_ATTRIBUTES
+          - HIDE_ADDITIONAL_TOOLTIP
+    '10':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: PURPLE_DYE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Złamane serce","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_purple","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot z:","italic":false,"color":"gray"},{"text":"","italic":false,"color":"dark_gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"eventu
+          walentynkowego (2025)","italic":false,"color":"white"}]}'
+          - '{"text":"","extra":[{"text":"","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Uderz
+          nim w przeciwnika, aby","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"złamać
+          jego ","italic":false,"color":"gray"},{"text":"serduszko","italic":false,"color":"light_purple"},{"text":"!","italic":false,"color":"gray"}]}'
+        custom-model-data: 56463536
+        enchants:
+          minecraft:unbreaking: 10
+        attribute-modifiers: {}
+        ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ATTRIBUTES
+          - HIDE_ADDITIONAL_TOOLTIP
+    '11':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: TOTEM_OF_UNDYING
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Totem ułaskawienia","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_purple","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot z:","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"eventu
+          halloween (2023)","italic":false,"color":"white"}]}'
+          - '""'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Trzymając
+          go po śmierci ","italic":false,"color":"gray"},{"text":"nie","italic":false,"color":"light_purple"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"stracisz
+          ","italic":false,"color":"light_purple"},{"text":"swoich przedmiotów!","italic":false,"color":"gray"}]}'
+        custom-model-data: 1
+    '12':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: GOLDEN_HELMET
+      meta:
+        ==: ItemMeta
+        meta-type: ARMOR
+        display-name: '{"text":"","extra":[{"text":"Korona ANARCHII","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gold","bold":false}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Ten
+          przedmiot jest wyjątkowy!","italic":false,"color":"yellow"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Na
+          serwerze znajdują się tylko jedna","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"taka
+          korona! Która nigdy nie zostanie","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"zniszczona.","italic":false,"color":"gray"}]}'
+          - '""'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Zalety
+          przedmiotu:","italic":false,"color":"yellow"}]}'
+          - '{"text":"","extra":["  ",{"text":"Stałe efekty:","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false}]}'
+          - '{"text":"","extra":["   ",{"text":"- ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Szybkość
+          II","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":["   ",{"text":"- ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Odporność
+          na ogień I","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":["   ",{"text":"- ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Siła
+          II","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":["   ",{"text":"- ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Odporność
+          III","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":["   ",{"text":"- ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Szczęście
+          I","italic":false,"color":"gray"}]}'
+        custom-model-data: 1
+        attribute-modifiers: {}
+        ItemFlags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_ADDITIONAL_TOOLTIP
+        Unbreakable: true
+        Damage: 8
+    '13':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: PLAYER_HEAD
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: '{"text":"","extra":[{"text":"Balonik z helem","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_aqua","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot zdobyty podczas","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Dnia
+          Dziecka 2025","italic":false,"color":"white"},{"text":"!","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Po
+          aktywacji unosi się, niszcząc","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"wszystkie
+          bloki znajdujące się nad nim","italic":false,"color":"gray"}]}'
+        custom-model-data: 811
+        enchants:
+          minecraft:unbreaking: 10
+        attribute-modifiers: {}
+        ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ATTRIBUTES
+          - HIDE_ADDITIONAL_TOOLTIP
+        skull-owner:
+          ==: PlayerProfile
+          uniqueId: e34f5719-cb82-3a9e-8149-84e90528fbf1
+          properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGY4NTUyMmVlODE1ZDExMDU4N2ZmZmM3NDExM2Y0MTlkOTI5NTk4ZTI0NjNiOGNlOWQzOWNhYTlmYjZmZjVhYiJ9fX0=
+    '14':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: BEETROOT_SOUP
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Krew wampira","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"red","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot z:","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"eventu
+          halloween (2023)","italic":false,"color":"white"}]}'
+          - '""'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Po
+          kliknięciu ulecz Cię","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"do
+          ","italic":false,"color":"gray"},{"text":"pełnego HP","italic":false,"color":"red"},{"text":"!","italic":false,"color":"gray"}]}'
+        custom-model-data: 1
+    '15':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: NETHERITE_HOE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Kosa","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot z:","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"eventu
+          halloween (2023)","italic":false,"color":"white"}]}'
+          - '""'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Twoje
+          uderzenie może ","italic":false,"color":"gray"},{"text":"co minute","italic":false,"color":"white"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"przestraszyć
+          przeciwnika nadając","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"mu
+          efekty utrudniające widoczność","italic":false,"color":"gray"}]}'
+        custom-model-data: 1
+        attribute-modifiers: {}
+        ItemFlags:
+          - HIDE_ATTRIBUTES
+          - HIDE_UNBREAKABLE
+          - HIDE_ADDITIONAL_TOOLTIP
+        Unbreakable: true
+        Damage: 2
+    '16':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: GOLDEN_AXE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Siekiera Grincha","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_green","bold":false}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot z:","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"eventu
+          świątecznego (2023)","italic":false,"color":"white"}]}'
+          - '""'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Po
+          ","italic":false,"color":"gray"},{"text":"uderzeniu ","italic":false,"color":"green"},{"text":"strzela
+          ","italic":false,"color":"gray"},{"text":"piorun","italic":false,"color":"white"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"w
+          przeciwnika zabierając mu ","italic":false,"color":"gray"},{"text":"30%","italic":false,"color":"red"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"jego
+          życia! ","italic":false,"color":"gray"},{"text":"Umiejętność ","italic":false,"color":"white"},{"text":"działa","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"raz
+          na 1 minute.","italic":false,"color":"gray"}]}'
+        custom-model-data: 1
+        enchants:
+          minecraft:fortune: 1
+        attribute-modifiers: {}
+        ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ATTRIBUTES
+          - HIDE_ADDITIONAL_TOOLTIP
+    '17':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: STRUCTURE_BLOCK
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        display-name: '{"text":"","extra":[{"text":"Blok widmo","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"red","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot zdobyty podczas","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Dnia
+          Dziecka 2025","italic":false,"color":"white"},{"text":"!","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Po
+          postawieniu na ziemi, ","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"uwalnia
+          ","italic":false,"color":"gray"},{"text":"energię","italic":false,"color":"yellow"},{"text":",
+          która obniża","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"maksymalny
+          limit ","italic":false,"color":"white"},{"text":"serc pobliskim","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"graczom
+          na określony czas.","italic":false,"color":"gray"},{"text":".","italic":false,"color":"gray"}]}'
+        custom-model-data: 74574576
+        enchants:
+          minecraft:unbreaking: 10
+        attribute-modifiers: {}
+        ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ATTRIBUTES
+          - HIDE_ADDITIONAL_TOOLTIP
+        blockMaterial: STRUCTURE_BLOCK
+    '18':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: EGG
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Turbo-Trap","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"green","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot zdobyty podczas","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Wielkanocnego
+          Wydarzenia 2025","italic":false,"color":"white"},{"text":"!","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Podczas
+          wystrzelenia Turbotrapu","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"budujesz
+          prostą pułapkę ","italic":false,"color":"white"},{"text":"w miejscu eksplozji!","italic":false,"color":"gray"}]}'
+        custom-model-data: 50
+        enchants:
+          minecraft:smite: 10
+        attribute-modifiers: {}
+        ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ATTRIBUTES
+          - HIDE_ADDITIONAL_TOOLTIP
+    '19':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: FEATHER
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Parawan","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"yellow","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot zdobyty z","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"wydarzenia
+          wakacyjnego 2024","italic":false,"color":"white"},{"text":"!","italic":false,"color":"gray"}]}'
+          - '""'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Po
+          użyciu tego przedmiotu odrzuca","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"wszystkich
+          przeciwników w okolicy!","italic":false,"color":"gray"}]}'
+        custom-model-data: 1
+    '20':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: NETHERITE_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Excalibur","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"yellow","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[{"text":"Dodatkowe obrażenia 0%","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"red","bold":false}]}'
+          - '""'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot zdobyty z","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"wydarzenia
+          wakacyjnego 2024","italic":false,"color":"white"},{"text":"!","italic":false,"color":"gray"}]}'
+          - '""'
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Aktualnie
+          zabójstw: ","italic":false,"color":"gray"},{"text":"0","italic":false,"color":"white"}]}'
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"-","italic":false,"strikethrough":true,"color":"white","bold":true},{"text":"-","italic":false,"strikethrough":true,"color":"white","bold":true},{"text":"-","italic":false,"strikethrough":true,"color":"white","bold":true},{"text":"-","italic":false,"strikethrough":true,"color":"white","bold":true},{"text":"-","italic":false,"strikethrough":true,"color":"white","bold":true},{"text":"-","italic":false,"strikethrough":true,"color":"white","bold":true},{"text":"-","italic":false,"strikethrough":true,"color":"white","bold":true},{"text":"-","italic":false,"strikethrough":true,"color":"white","bold":true},{"text":"-","italic":false,"strikethrough":true,"color":"white","bold":true},{"text":"-","italic":false,"strikethrough":true,"color":"white","bold":true},{"text":"
+          ","italic":false,"strikethrough":false,"bold":false},{"text":"0%","italic":false,"color":"yellow"}]}'
+          - '""'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Zapełnienie
+          paska zapewnia","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Ci
+          ","italic":false,"color":"gray"},{"text":"12 punktów obrażeń","italic":false,"color":"white"},{"text":",
+          co","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"jest
+          równoznaczne z ","italic":false,"color":"gray"},{"text":"ostrościa 7","italic":false,"color":"yellow"},{"text":"!","italic":false,"color":"gray"}]}'
+          - '""'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Obrażenia
+          od ataku: ","italic":false,"color":"gray"},{"text":"11.5","italic":false,"color":"white"}]}'
+        custom-model-data: 5
+        enchants:
+          minecraft:fire_aspect: 2
+          minecraft:sharpness: 6
+          minecraft:unbreaking: 3
+        ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ADDITIONAL_TOOLTIP
+    '21':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: NETHERITE_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Króliczy miecz","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_aqua","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[{"text":"Dodatkowe obrażenia 0%","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"red","bold":false}]}'
+          - '{"text":"","extra":[{"text":" » ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot z ","italic":false,"color":"gray"},{"text":"wydarzenia","italic":false,"color":"white"}]}'
+          - '{"text":"","extra":[{"text":" » ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"wielkanocnego
+          ","italic":false,"color":"white"},{"text":"z ","italic":false,"color":"gray"},{"text":"2024
+          roku","italic":false,"color":"white"}]}'
+          - '""'
+          - '{"text":"","extra":[{"text":" » ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Po
+          uderzeniu przeciwnika blokuje","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[{"text":" » ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"możliwość
+          skakania na ","italic":false,"color":"gray"},{"text":"4 sekundy","italic":false,"color":"white"},{"text":"!","italic":false,"color":"gray"}]}'
+        custom-model-data: 2
+        enchants:
+          minecraft:fire_aspect: 2
+          minecraft:sharpness: 6
+        ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ADDITIONAL_TOOLTIP
+    '22':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: GOLDEN_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Marchewkowy miecz","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gold","bold":false}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Dzięki
+          niemu możesz ","italic":false,"color":"gray"},{"text":"zamrozić ","italic":false,"color":"aqua"},{"text":"przeciwnika","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"po
+          ","italic":false,"color":"gray"},{"text":"uderzeniu ","italic":false,"color":"red"},{"text":"na
+          ","italic":false,"color":"gray"},{"text":"sekundę!","italic":false,"color":"green"}]}'
+          - '""'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Przedmiot
+          z ","italic":false,"color":"gray"},{"text":"EVENTU WIELKANOCNEGO!","italic":false,"underlined":true,"color":"yellow"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Zdobyty:
+          ","italic":false,"color":"gray"},{"text":"09-04-2023, 08:30:08","italic":false,"color":"white"}]}'
+        custom-model-data: 1
+        attribute-modifiers: {}
+        ItemFlags:
+          - HIDE_ATTRIBUTES
+          - HIDE_ADDITIONAL_TOOLTIP
+    '23':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: PLAYER_HEAD
+      meta:
+        ==: ItemMeta
+        meta-type: SKULL
+        display-name: '{"text":"","extra":[{"text":"Kostka rubika","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"yellow","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Kostka
+          rubika była do zdobycia","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"w
+          ","italic":false,"color":"gray"},{"text":"2024 roku ","italic":false,"color":"white"},{"text":"podczas
+          ","italic":false,"color":"gray"},{"text":"dnia dziecka","italic":false,"color":"green"}]}'
+          - '""'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Uderz
+          gracza, aby jego ekwipunek","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"został
+          ","italic":false,"color":"gray"},{"text":"przemieszany!","italic":false,"color":"white"}]}'
+        custom-model-data: 1
+        skull-owner:
+          ==: PlayerProfile
+          uniqueId: c52583d6-df4b-30ac-9cf5-ee7be47a7203
+          properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODUxM2YwZjFkYzA2MzJkYjhmYzFjMjc5MmE2NjI5ZTA5ZDQ3YzdiMTJjNjM4MjRhNzVjOTRiZjRjZDdlODFkYyJ9fX0
+    '24':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: ALLIUM
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Lizak","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"light_purple","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Przedmiot
+          zdobyty w ","italic":false,"color":"gray"},{"text":"dzień dziecka","italic":false,"color":"white"},{"text":"!","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Trzymaj
+          go w ręce aby otrzymywać:","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":["  ",{"text":"- ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Efekt
+          SIŁY 1","italic":false,"color":"white"}]}'
+        custom-model-data: 1
+    '25':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: POPPY
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Róża kupidyna","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"red","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Przedmiot
+          zdobyty w ","italic":false,"color":"gray"},{"text":"walentynki w 2024 roku","italic":false,"color":"white"},{"text":"!","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Trzymaj
+          go w ręce aby otrzymywać:","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":["  ",{"text":"- ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Efekt
+          odporności 1","italic":false,"color":"white"}]}'
+          - '{"text":"","extra":["  ",{"text":"- ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Efekt
+          regeneracji 1","italic":false,"color":"white"}]}'
+        custom-model-data: 1
+    '26':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: STICK
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Rózga","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot z:","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"eventu
+          świątecznego (2023)","italic":false,"color":"white"}]}'
+          - '""'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Odrzuca
+          ","italic":false,"color":"red"},{"text":"z potężna siła","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"niegrzecznych
+          graczy!","italic":false,"color":"gray"}]}'
+        custom-model-data: 1000
+        enchants:
+          minecraft:knockback: 4
+        attribute-modifiers: {}
+        ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ATTRIBUTES
+          - HIDE_ADDITIONAL_TOOLTIP
+    '27':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: BOWL
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Ciepłe mleko","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"blue","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot z:","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"eventu
+          świątecznego (2024)","italic":false,"color":"white"}]}'
+          - '{"text":"","extra":[{"text":"","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Po
+          wypiciu usuwa wszystkie","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"negatywne
+          efekty","italic":false,"color":"red"},{"text":"! Również posiada","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"mechanike
+          ","italic":false,"color":"gray"},{"text":"stakowania","italic":false,"color":"gray"}]}'
+        custom-model-data: 43634712
+        enchants:
+          minecraft:unbreaking: 10
+        attribute-modifiers: {}
+        ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ATTRIBUTES
+          - HIDE_ADDITIONAL_TOOLTIP
+    '28':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: LIME_CANDLE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Zatruty ołówek","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"green","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot zdobyty z","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"wydarzenia
+          szkolnego 2024","italic":false,"color":"white"},{"text":"!","italic":false,"color":"gray"}]}'
+          - '""'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Po
+          uderzeniu przeciwnika","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"otrzymuje
+          on ","italic":false,"color":"gray"},{"text":"trujący efekt","italic":false,"color":"red"},{"text":"!","italic":false,"color":"gray"}]}'
+        custom-model-data: 14
+    '29':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: ENCHANTED_GOLDEN_APPLE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Wampirze jabłko","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"red","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot z:","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"eventu
+          halloween (2024)","italic":false,"color":"white"}]}'
+          - '{"text":"","extra":[{"text":"","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Po
+          zjedzeniu otrzymujesz na","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"krótki
+          czas ","italic":false,"color":"gray"},{"text":"siły II","italic":false,"color":"red"},{"text":"!","italic":false,"color":"gray"}]}'
+        custom-model-data: 5324
+    '30':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: EGG
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Olaf","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"aqua","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Przedmiot
+          z ","italic":false,"color":"gray"},{"text":"światecznego wydarzenia 2025","italic":false,"color":"white"},{"text":"!","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Po
+          trafieniu przeciwnika przywoła","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"bałwana
+          Olafa","italic":false,"color":"aqua"},{"text":", który ","italic":false,"color":"gray"},{"text":"zasłoni
+          mu widok","italic":false,"color":"red"},{"text":"!","italic":false,"color":"gray"}]}'
+        custom-model-data: 53
+        enchants:
+          minecraft:unbreaking: 10
+        attribute-modifiers: {}
+        ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ATTRIBUTES
+          - HIDE_ADDITIONAL_TOOLTIP
+    '31':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: GOLDEN_HOE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Różdżka iluzjonisty","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_purple","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot zdobyty podczas","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"wydarzenia
+          cyrkowego 2025","italic":false,"color":"white"},{"text":"!","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"LPM:
+          przywołuje ","italic":false,"color":"gray"},{"text":"Szczęki Evokera","italic":false,"color":"light_purple"},{"text":"","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"atakujące
+          przeciwników na wprost.","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"PPM:
+          ","italic":false,"color":"gray"},{"text":"znikasz","italic":false,"color":"light_purple"},{"text":"
+          na ","italic":false,"color":"gray"},{"text":"4s","italic":false,"color":"yellow"},{"text":"
+          i tworzysz","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"klona","italic":false,"color":"light_purple"},{"text":"
+          biegnącego do przodu.","italic":false,"color":"gray"}]}'
+        custom-model-data: 2
+        enchants:
+          minecraft:unbreaking: 10
+        attribute-modifiers: {}
+        ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ATTRIBUTES
+          - HIDE_ADDITIONAL_TOOLTIP
+    '32':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: DIAMOND_SHOVEL
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Łopata grincha","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"green","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot z:","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"eventu
+          świątecznego (2024)","italic":false,"color":"white"}]}'
+          - '{"text":"","extra":[{"text":"","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Po
+          ","italic":false,"color":"gray"},{"text":"uderzeniu ","italic":false,"color":"green"},{"text":"przeciwnika","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"zostaje
+          on ","italic":false,"color":"gray"},{"text":"ogłuszony","italic":false,"color":"red"},{"text":"
+          przez co","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"rotacja
+          zostaje wylosowana","italic":false,"color":"gray"},{"text":"!","italic":false,"color":"gray"}]}'
+        custom-model-data: 4572321
+        enchants:
+          minecraft:unbreaking: 10
+        attribute-modifiers: {}
+        ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ATTRIBUTES
+          - HIDE_ADDITIONAL_TOOLTIP
+    '33':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: COOKIE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Piernik","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gold","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot z:","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"eventu
+          świątecznego (2024)","italic":false,"color":"white"}]}'
+          - '{"text":"","extra":[{"text":"","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Po
+          zjedzeniu ","italic":false,"color":"gray"},{"text":"piernika ","italic":false,"color":"yellow"},{"text":"otrzmujesz","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"efekt
+          ","italic":false,"color":"gray"},{"text":"szybkości kopania 10","italic":false,"color":"green"},{"text":"!","italic":false,"color":"gray"}]}'
+        custom-model-data: 100000000
+        enchants:
+          minecraft:unbreaking: 10
+        attribute-modifiers: {}
+        ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ATTRIBUTES
+          - HIDE_ADDITIONAL_TOOLTIP
+    '34':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: SNOWBALL
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Śnieżka","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"white","bold":false}]}'
+        lore:
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot z:","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"wydarzenia
+          świątecznego (2023)","italic":false,"color":"white"}]}'
+          - '""'
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Po
+          trafieniu ","italic":false,"color":"gray"},{"text":"zamieniasz się","italic":false,"color":"yellow"}]}'
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"z
+          przeciwnikiem miejscem!","italic":false,"color":"gray"}]}'
+        enchants:
+          minecraft:unbreaking: 10
+        attribute-modifiers: {}
+        ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ATTRIBUTES
+          - HIDE_ADDITIONAL_TOOLTIP
+    '35':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: BEACON
+      meta:
+        ==: ItemMeta
+        meta-type: TILE_ENTITY
+        display-name: '{"text":"","extra":[{"text":"Cudowna Latarnia","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"light_purple","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Przedmiot
+          z ","italic":false,"color":"gray"},{"text":"światecznego wydarzenia 2025","italic":false,"color":"white"},{"text":"!","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Po
+          postawieniu otrzymujesz:","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Regenerację
+          V ","italic":false,"color":"light_purple"},{"text":"(20s)","italic":false,"color":"dark_gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Absorpcję
+          VI ","italic":false,"color":"yellow"},{"text":"(10s)","italic":false,"color":"dark_gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Siłę
+          II ","italic":false,"color":"red"},{"text":"(10s)","italic":false,"color":"dark_gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Fontanna
+          pozostanie aktywna przez ","italic":false,"color":"gray"},{"text":"30 sekund","italic":false,"color":"white"},{"text":".","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Efekty
+          działają w zasięgu ","italic":false,"color":"gray"},{"text":"30 kratek","italic":false,"color":"white"},{"text":".","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Zniszczenie
+          fontanny usuwa efekty.","italic":false,"color":"gray"}]}'
+        custom-model-data: 888
+        enchants:
+          minecraft:unbreaking: 10
+        attribute-modifiers: {}
+        ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ATTRIBUTES
+          - HIDE_ADDITIONAL_TOOLTIP
+        blockMaterial: BEACON
+    '36':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: BOW
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Łuk kupidyna","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_red","bold":false}]}'
+        lore:
+          - '""'
+          - '{"text":"","extra":[{"text":"Specjalny przedmiot!","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_purple","bold":true}]}'
+          - '{"text":"","extra":[{"text":"Masz szanse, że trafiony przez","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+          - '{"text":"","extra":[{"text":"Ciebie gracz zostaje ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false},{"text":"oślepiony!","italic":false,"color":"light_purple"}]}'
+        custom-model-data: 1
+        enchants:
+          minecraft:flame: 1
+          minecraft:infinity: 1
+          minecraft:power: 4
+          minecraft:unbreaking: 3
+    '37':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: CROSSBOW
+      meta:
+        ==: ItemMeta
+        meta-type: CROSSBOW
+        display-name: '{"text":"","extra":[{"text":"Marchewkowa Kusza","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gold","bold":true}]}'
+        lore:
+          - '""'
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot z ","italic":false,"color":"gray"},{"text":"wielkanocnego","italic":false,"color":"white"}]}'
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"wydarzenia
+          ","italic":false,"color":"white"},{"text":"z ","italic":false,"color":"gray"},{"text":"2024
+          roku","italic":false,"color":"yellow"},{"text":"!","italic":false,"color":"gray"}]}'
+          - '""'
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Ta
+          ","italic":false,"color":"gray"},{"text":"niezwykła ","italic":false,"color":"green"},{"text":"kusza
+          zapewnia ci","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"zdumiewającą
+          zdolność przyciągania","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"do
+          siebie ","italic":false,"color":"gray"},{"text":"graczy","italic":false,"color":"yellow"},{"text":",
+          tworząc zupełnie","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"nowe
+          możliwości eksploracji i walki!","italic":false,"color":"gray"}]}'
+        custom-model-data: 10
+    '38':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: RED_CANDLE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Dynamit","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_red","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Ten
+          przedmiot umożliwi tobie zniszczenie","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"skały
+          macierzystej! Wystarczy kliknąć","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"tylko
+          ","italic":false,"color":"gray"},{"text":"prawy ","italic":false,"color":"red"},{"text":"przycisk!","italic":false,"color":"gray"}]}'
+        custom-model-data: 1
+    '39':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: GOAT_HORN
+      meta:
+        ==: ItemMeta
+        meta-type: MUSIC_INSTRUMENT
+        display-name: '"§d§lRóg Jednorożca"'
+        lore:
+          - '" §8» §7Jest to przedmiot z:"'
+          - '" §8» §feventu walentynkowego (2026)"'
+          - '"§7"'
+          - '" §8» §7Po użyciu przywołujesz §djednorożca§7,"'
+          - '" §8» §7którym możesz jeździć! Niszczy bloki"'
+          - '" §8» §7na swojej drodze i §cogłusza graczy§7,"'
+          - '" §8» §7w których wjedziesz!"'
+        custom-model-data: 1
+        enchants:
+          minecraft:unbreaking: 10
+        ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ADDITIONAL_TOOLTIP
+    '40':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: NETHERITE_SWORD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Piekielny miecz","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"red","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[{"text":"Dodatkowe obrażenia 0%","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"red","bold":false}]}'
+          - '{"text":"","extra":[{"text":"","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gray","bold":false}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Po
+          uderzeniu przeciwnika podpalasz","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"go
+          ","italic":false,"color":"gray"},{"text":"piekielnym ogniem","italic":false,"color":"red"},{"text":",
+          który","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"ignoruje
+          ","italic":false,"color":"gray"},{"text":"odporności na ogień","italic":false,"color":"white"},{"text":"!","italic":false,"color":"gray"}]}'
+        custom-model-data: 666
+        enchants:
+          minecraft:fire_aspect: 1
+          minecraft:sharpness: 5
+          minecraft:unbreaking: 5
+        ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_ADDITIONAL_TOOLTIP
+    '41':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: BLAZE_ROD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Rozgotowana kukurydza","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"green","bold":true}],"italic":false}'
+        lore:
+          - '{"text":"","extra":[{"text":"» ","italic":false,"color":"dark_gray"},{"text":"Jest
+          to przedmiot zdobyty z","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[{"text":"» ","italic":false,"color":"dark_gray"},{"text":"wydarzenia
+          wakacyjnego 2024","italic":false,"color":"white"},{"text":"!","italic":false,"color":"gray"}]}'
+          - '""'
+          - '{"text":"","extra":[{"text":"» ","italic":false,"color":"dark_gray"},{"text":"Wystrzeliwuje
+          magiczny pocisk,","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[{"text":"» ","italic":false,"color":"dark_gray"},{"text":"który
+          niszczy zbroję oraz zadaje","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[{"text":"» ","italic":false,"color":"dark_gray"},{"text":"obrażenia
+          w miejscu wybuchu.","italic":false,"color":"gray"}]}'
+        custom-model-data: 1
+        ItemFlags:
+          - HIDE_UNBREAKABLE
+        Unbreakable: true
+        custom: H4sIAAAAAAAA/9WVW2sTURDHT2wwtwcRv8BxQfASio0RIRWKbSki3hAviEiY3TPdnOzumXD2LHG3EfwafgfffNQnL99I9MEXJ9sYa4OF+NQu/FgOMzsz/2EP/6YQTXHl6ebkoSVHAcVr/c5av/uYyndnEmSpo6SfkMK4r8BBTdR9ohjBpIKflji9GxO46aGy8UaIhqilzmoTluFpnIuS3T81RU3pdBRDXhfV+5CgeLfn4Stnweu92PPKTK/nhRbReG0vMwptrA0qr7cLcYptz3E2ZzyiIuR5x2BARlmU2VwVwF/4FHOusxmnTseI0A0sZeFgXoD83SwNwB2oqR3EOpgdX7+cN/EOhxqiepcs1llJTXz7M+94oB1y9qISBTbqhxbyI9V8+iDns88i/zl8++ASy66zFncwddKRHNkCVaLJyUKRn7tcFgsyj9hARR5z1b+HmvUY5zxLgUaDHEMEQT40GJLsXO10F7T9c3fnl9mQOOV54scx39Lf+p7lXLHAWI+zIcoEQh0UJpcjCnQatZcS//NECY/c5/c2l0anRVDwTfAtDb+8lWShkAUoGOJS4r+fKPHkW/j6cf9qyETjMA0yOc79LBhkq0v/8RXRemJ8i3zJ/BgrK+LMVukc96bGsc2+MfWHFdG4rRXuxFC6Q7Up5GHnuT5znu7EhyDKRi1xdqCVQtMPKBmRQVNazbnp58wWc4lZZbrMBnOLWWe2mU3mOXOZ2WEuMg+YC8wN5hpzU4hfTotqIgYHAAA=
+    '42':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: BOW
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Arcus Magnus","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"green","bold":true}],"italic":false}'
+        lore:
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot z:","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"eventu
+          halloween (2024)","italic":false,"color":"white"}]}'
+          - '""'
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Łuk,
+          który pozwala na","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"niszczycielskie
+          ","italic":false,"color":"yellow"},{"text":"combo!","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Po
+          trafieniu przeciwnika","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"zadajesz
+          mu ","italic":false,"color":"gray"},{"text":"ogromne obrażenia","italic":false,"color":"red"},{"text":",
+          które","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"zwiększają
+          się z każdym trafieniem!","italic":false,"color":"gray"}]}'
+        custom-model-data: 5324
+        enchants:
+          minecraft:unbreaking: 3
+        ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_UNBREAKABLE
+        Unbreakable: true
+    '43':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: GOLDEN_CARROT
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Super Nieskończona Marchewka","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"gold","bold":true}],"italic":false}'
+        lore:
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot zdobyty podczas","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"wielkanocnego
+          wydarzenia 2026","italic":false,"color":"white"}]}'
+          - '""'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Po
+          użyciu ","italic":false,"color":"gray"},{"text":"powiększa cię do ","italic":false,"color":"white"},{"text":"ogromnej
+          wielkości","italic":false,"color":"gold"},{"text":",","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"nakłada
+          ","italic":false,"color":"gray"},{"text":"Spowolnienie II ","italic":false,"color":"red"},{"text":"i
+          ","italic":false,"color":"gray"},{"text":"Odporność III","italic":false,"color":"green"}]}'
+          - '{"text":"","extra":[" ",{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"oraz
+          ","italic":false,"color":"gray"},{"text":"zwiększa ","italic":false,"color":"red"},{"text":"obrażenia
+          krytyczne","italic":false,"color":"light_purple"},{"text":"!","italic":false,"color":"gray"}]}'
+        custom-model-data: 2026
+        ItemFlags:
+          - HIDE_UNBREAKABLE
+        Unbreakable: true
+        custom: H4sIAAAAAAAA/82WTWsTQRjHJ21p0qQietPTuCKoDdrEVKUKaluKFfsCrQURWSY7k824m3mW2Vljtu1FBS/iXfwCnrxY8GBP2oDQryB4FARPngWfpCFNW7qKpx5+7C4zz8v/P7szmyUkRXL3VFkL5rGyL1L9ZOi25GLaZ25ICBnIEro8sbqgwYADfsEuFuyxJWhfS6tl5nhRkCPHqpJzoWwHagEooUwr9CSSRY600iDDSA4pIZPIJeQcMo3MI+eRa8gZ5AJyC7mO3EemkCvIDWQCOYucRi4iFlYZ2dtjqdNjcdWJQgM1uwZc+DZnhqVJpgzgC6ZaXWJLgxUfWLvl1NTvm2SIpEOjpWrrb49jUtDbT/3k6GQ74Wwr3xSmIyT9I0vSXIaBzxoZMjDHaoK8X7HEE6OZNf5gxWrHW+OWCz638lakuNC+VIJb4xXmhyJvGZyMExajQGg6J0XoQfO5E4NidJZppyrqHsPIcivBuNERhrR69ISpaojcajcRlCtR6DDTk1sa5kun87j2sFvM2js0RAbughYZlDlIvu0IsKiV3xHBmfZsV7NGopJPH2m3387IfzbcU7pTtVPijggNNUADHQtek2BozKHcMA0aAHdiFu4T2KN9jXw9hALrVWnEjsK6FL7HFDhKuEDrDewsFkoyWhwtXk5W12dZKTiECncv4QLQqLnRcGRE98k52JYA6nLztRfGjDp4QzkkRne+uk4wuBpqSjyibXOh+caRicG7+s0nmp6qHHrDFfOaTxlniYZp0ePXIroNvpL43gk6M5Ps9K5a8i9zhVA7k+d5AFrhcmy+wCozyT67h95n0Cz+d4/j7vucFOJLt2rsINKB3/MxQFmz5kZ7V/A0bn5OrMS/r9Gp5F0kS44vL6+Clq5UzLerLKyKMEOy2+e+bZhLThz4d9BPUld/eakP/aRPcvwFeJkjaS1q8Fjw7ZM0NRpsPSvgcKG09e7zSOtmbH2p+BNHxoZfvf2O11LTrH8h5A8iTkXcpwgAAA==
+    '44':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: POISONOUS_POTATO
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Spleśniała kanapka","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_green","bold":true}],"italic":false}'
+        lore:
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray"},{"text":"Jest
+          to przedmiot zdobyty z","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray"},{"text":"wydarzenia
+          szkolnego 2024","italic":false,"color":"white"},{"text":"!","italic":false,"color":"gray"}]}'
+          - '""'
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray"},{"text":"Po
+          uderzeniu przeciwnika","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray"},{"text":"zarazisz
+          go ","italic":false,"color":"gray"},{"text":"chorobą","italic":false,"color":"green"},{"text":"!","italic":false,"color":"gray"}]}'
+        custom-model-data: 53
+        ItemFlags:
+          - HIDE_UNBREAKABLE
+        Unbreakable: true
+    '45':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: HONEY_BOTTLE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Przeterminowany trunek","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_green","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot zdobyty podczas","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"wydarzenia
+          pirackiego 2025","italic":false,"color":"white"},{"text":"!","italic":false,"color":"gray"}]}'
+          - '""'
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Po
+          rzuceniu na ziemię, uwalnia ","italic":false,"color":"gray"},{"text":"mgiełkę","italic":false,"color":"yellow"},{"text":",
+          która","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"nakłada
+          ","italic":false,"color":"gray"},{"text":"truciznę ","italic":false,"color":"green"},{"text":"i
+          ","italic":false,"color":"gray"},{"text":"spowolnienie","italic":false,"color":"white"}]}'
+          - '{"text":"","extra":[{"text":"» ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"na
+          pobliskich graczy przez ","italic":false,"color":"gray"},{"text":"kilkadziesiąt
+          ","italic":false,"color":"red"},{"text":"sekund.","italic":false,"color":"gray"}]}'
+        custom-model-data: 4325325
+        enchants:
+          minecraft:unbreaking: 3
+        ItemFlags:
+          - HIDE_ENCHANTS
+          - HIDE_UNBREAKABLE
+        Unbreakable: true
+    '46':
+      ==: org.bukkit.inventory.ItemStack
+      v: 3700
+      type: FISHING_ROD
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '{"text":"","extra":[{"text":"Wędka Guardiana","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_aqua","bold":true}]}'
+        lore:
+          - '{"text":"","extra":[{"text":" » ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Jest
+          to przedmiot zdobyty podczas","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[{"text":" » ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Wydarzenia
+          Wakacyjnego 2026","italic":false,"color":"white"},{"text":"!","italic":false,"color":"gray"}]}'
+          - '""'
+          - '{"text":"","extra":[{"text":" » ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Zarzuć
+          wędkę, aby wystawić ","italic":false,"color":"gray"},{"text":"Strażnika
+          Głębin","italic":false,"color":"dark_aqua"},{"text":",","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[{"text":" » ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"który
+          w promieniu ","italic":false,"color":"gray"},{"text":"6 kratek ","italic":false,"color":"aqua"},{"text":"nakłada
+          na wrogów","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[{"text":" » ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"zmęczenie
+          kopania I","italic":false,"color":"white"},{"text":".","italic":false,"color":"gray"}]}'
+          - '""'
+          - '{"text":"","extra":[{"text":" » ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Strażnik
+          trzyma się żyłki, więc musisz cały czas","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[{"text":" » ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"trzymać
+          wędkę w ręce, inaczej efekt znika.","italic":false,"color":"gray"}]}'
+          - '{"text":"","extra":[{"text":" » ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Da
+          się go zabić, ale efekt trwa jeszcze ","italic":false,"color":"gray"},{"text":"3
+          sekundy","italic":false,"color":"white"},{"text":".","italic":false,"color":"gray"}]}'
+          - '""'
+          - '{"text":"","extra":[{"text":" » ","obfuscated":false,"italic":false,"underlined":false,"strikethrough":false,"color":"dark_gray","bold":false},{"text":"Na
+          ciebie efekt nie działa!","italic":false,"color":"gray"}]}'
+        custom-model-data: 202654
+        Unbreakable: true

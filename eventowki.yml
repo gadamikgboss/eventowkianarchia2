@@ -1,0 +1,350 @@
+blocked-regions:
+  - spawn
+
+thunder-after-kill: false
+
+eventowki:
+  hydroklatka:
+    material: BLAZE_ROD
+    display-name: '§3§lWyrzutnia Hydro Klatki'
+    cooldown: 150
+    time: 20
+    radius: 10
+    elytra-disable: true
+    regen-broken-blocks: false
+    teleport-on-move-out: true
+    place-cooldown:
+      enabled: true
+      time: 30
+      radius: 30
+  marchewkowakusza:
+    display-name: "&6&lMarchewkowa Kusza"
+    cooldown: 90
+    blocked-worlds:
+      - world_the_end
+      - world_nether
+  dynamit:
+    display-name: "&4&lDynamit"
+    cooldown: 60
+    material: RED_CANDLE
+  watacukrowa:
+    material: PINK_DYE
+    display-name: '&b&lWata cukrowa'
+    cooldown: 5
+  balonik:
+    blocked-regions:
+      - pvp
+    material: PLAYER_HEAD
+    display-name: '§3§lBalonik z helem'
+    cooldown: 5
+  hydrotrojzab:
+    display-name: '&3&lHydro Trójząb'
+    material: TRIDENT
+    shoot-cooldown: 30
+    fly-cooldown: 30
+    damage: 1
+    radius: 3
+  blokwidmo:
+    material: STRUCTURE_BLOCK
+    display-name: '§c§lBlok widmo'
+    cooldown: 180
+    time: 90
+    health-grab: -20
+  ulepszonaelytra:
+    material: ELYTRA
+    display-name: '§5§lWzmocniona elytra'
+    radius: 3
+    damage: 30
+  parawan:
+    material: FEATHER
+    display-name: '§e§lParawan'
+    cooldown: 5
+  sakwa:
+    material: RABBIT_FOOT
+    display-name: '§a§lSakiewka dropu'
+  boskitopor:
+    material: IRON_AXE
+    display-name: '§b§lBoski topór'
+    cooldown: 90
+    time: 10
+  zlamaneserduszko:
+    material: PURPLE_DYE
+    display-name: '§5§lZłamane serce'
+    cooldown: 5
+    time: 20
+  bombarda:
+    material: FIRE_CHARGE
+    display-name: '§5§lBombarda maxima'
+    blocked-regions:
+      - pvp
+    cooldown: 5
+  lizak:
+    material: ALLIUM
+    display-name: '&d&lLizak'
+    change-size: 1.0
+  nielota:
+    display-name: '§5§lWędka nielota'
+    cooldown: 60
+    time: 15
+  rozakupidyna:
+    material: POPPY
+    display-name: '&c&lRóża kupidyna'
+  kroliczymiecz:
+    display-name: '§3§lKróliczy miecz'
+    cooldown: 120
+    time: 15
+  kostkarubika:
+    display-name: '§e§lKostka rubika'
+    cooldown: 5
+    material: PLAYER_HEAD
+  marchewkowymiecz:
+    display-name: '§6Marchewkowy miecz'
+    cooldown: 90
+    material: GOLDEN_SWORD
+    time: 2
+  korona:
+    material: GOLDEN_HELMET
+    display-name: '§6Korona ANARCHII'
+  siekieragrincza:
+    display-name: '§2Siekiera Grincha'
+    cooldown: 60
+    material: GOLDEN_AXE
+  kosa:
+    display-name: '§8§lKosa'
+    cooldown: 60
+    material: NETHERITE_HOE
+    time: 10
+  krewwampira:
+    material: BEETROOT_SOUP
+    display-name: '§c§lKrew wampira'
+    cooldown: 1
+  totemulaskawienia:
+    material: TOTEM_OF_UNDYING
+    name: '§5§lTotem ułaskawienia'
+  sniezkateleportacji:
+    display-name: '§fŚnieżka'
+    cooldown: 5
+    material: SNOWBALL
+    blocked-worlds:
+      - world_the_end
+      - world_nether
+  zatrutyolowek:
+    display-name: '§a§lZatruty ołówek'
+    cooldown: 90
+    material: LIME_CANDLE
+    time: 20
+  excalibur:
+    material: NETHERITE_SWORD
+    name: '§e§lExcalibur'
+    damage: 0.055
+  wedkasurfera:
+    display-name: "&b&lWędka surferka"
+    cooldown: 60
+    multiply: 2.5
+  wedkaguardiana:
+    display-name: "&3&lWędka Guardiana"
+    cooldown: 60
+    material: FISHING_ROD
+  jablko:
+    material: ENCHANTED_GOLDEN_APPLE
+    display-name: '§c§lWampirze jabłko'
+    time: 6
+  cieplemleko:
+    material: BOWL
+    display-name: '§9§lCiepłe mleko'
+    cooldown: 5
+  piernik:
+    material: COOKIE
+    display-name: '§6§lPiernik'
+    cooldown: 5
+    time: 10
+  lopatagrincza:
+    display-name: '§a§lŁopata grincha'
+    cooldown: 90
+    material: DIAMOND_SHOVEL
+    time: 12
+  smoczymiecz:
+    material: NETHERITE_SWORD
+    display-name: '&d&lSmoczy miecz'
+    cooldown: 15
+  jajkoolafa:
+    display-name: '&b&lOlaf'
+    cooldown: 60
+    material: EGG
+  cudownalatarnia:
+    display-name: '&d&lCudowna Latarnia'
+    cooldown: 60
+    material: BEACON
+    time: 30
+  rozdzkailuzjonisty:
+    display-name: '&5&lRóżdżka iluzjonisty'
+    cooldown_lpm: 30
+    damage: 60
+    cooldown_ppm: 60
+    material: GOLDEN_HOE
+    time: 6
+    allow-multiple-hits: true
+  sniezynka:
+    display-name: '&bSniezynka'
+    cooldown: 15
+    material: SNOWBALL
+  rogjednorozca:
+    display-name: '§d§lRóg Jednorożca'
+    cooldown: 60
+    time: 5
+    material: GOAT_HORN
+    blocked-regions:
+      - liniaspawn
+  piekielnymiecz:
+    display-name: '§c§lPiekielny miecz'
+    material: NETHERITE_SWORD
+  turbotrap:
+    material: EGG
+    blocked-regions:
+      - pvp
+    cooldown: 1
+    display-name: '§a§lTurbo-Trap'
+    blocks:
+      - OAK_TRAPDOOR:0:0:0:90
+      - OBSIDIAN:1:0:0
+      - OBSIDIAN:-1:0:0
+      - OBSIDIAN:0:0:-1
+      - OBSIDIAN:1:1:0
+      - OBSIDIAN:-1:1:0
+      - OBSIDIAN:0:1:-1
+      - OBSIDIAN:1:2:0
+      - OBSIDIAN:-1:2:0
+      - OBSIDIAN:0:2:0
+      - OBSIDIAN:1:-1:0
+      - OBSIDIAN:-1:-1:0
+      - OBSIDIAN:0:-1:-1
+      - OBSIDIAN:1:-2:0
+      - OBSIDIAN:-1:-2:0
+      - OBSIDIAN:0:-2:1
+      - OBSIDIAN:0:-2:-1
+      - OBSIDIAN:1:-3:0
+      - OBSIDIAN:-1:-3:0
+      - OBSIDIAN:0:-3:1
+      - OBSIDIAN:0:-3:-1
+      - OBSIDIAN:1:-4:0
+      - OBSIDIAN:-1:-4:0
+      - OBSIDIAN:0:-4:1
+      - OBSIDIAN:0:-4:-1
+      - OBSIDIAN:1:-5:0
+      - OBSIDIAN:-1:-5:0
+      - OBSIDIAN:0:-5:1
+      - OBSIDIAN:0:-5:-1
+      - OBSIDIAN:1:-6:0
+      - OBSIDIAN:-1:-6:0
+      - OBSIDIAN:0:-6:1
+      - OBSIDIAN:0:-6:-1
+      - OBSIDIAN:2:-7:0
+      - OBSIDIAN:-2:-7:0
+      - OBSIDIAN:0:-7:1
+      - OBSIDIAN:0:-7:-1
+      - OBSIDIAN:1:-7:1
+      - OBSIDIAN:-1:-7:-1
+      - OBSIDIAN:-1:-7:1
+      - OBSIDIAN:1:-7:-1
+      - OBSIDIAN:2:-8:0
+      - OBSIDIAN:-2:-8:0
+      - OBSIDIAN:0:-8:1
+      - OBSIDIAN:0:-8:-1
+      - OBSIDIAN:1:-8:1
+      - OBSIDIAN:-1:-8:-1
+      - OBSIDIAN:-1:-8:1
+      - OBSIDIAN:1:-8:-1
+      - OBSIDIAN:2:-9:0
+      - OBSIDIAN:-2:-9:0
+      - OBSIDIAN:0:-9:1
+      - OBSIDIAN:0:-9:-1
+      - OBSIDIAN:1:-9:1
+      - OBSIDIAN:-1:-9:-1
+      - OBSIDIAN:-1:-9:1
+      - OBSIDIAN:1:-9:-1
+      - OBSIDIAN:1:-10:0
+      - OBSIDIAN:-1:-10:0
+      - OBSIDIAN:0:-10:1
+      - OBSIDIAN:0:-10:-1
+      - OBSIDIAN:0:-10:0
+      - WHITE_BANNER:0:-3:0:0
+      - WHITE_BANNER:0:-4:0:90
+      - WHITE_BANNER:0:-5:0:0
+      - WHITE_BANNER:0:-6:0:90
+      - WHITE_BANNER:0:-7:0:0
+      - WHITE_BANNER:0:-8:0:90
+      - WHITE_BANNER:0:-9:0:0
+      - WHITE_BANNER:0:1:0:0
+      - COBWEB:1:-9:0
+      - COBWEB:-1:-9:0
+      - OAK_FENCE:1:-8:0
+      - OAK_FENCE:-1:-8:0
+      - OAK_FENCE:1:-7:0
+      - OAK_FENCE:-1:-7:0
+      - AIR:0:-1:0
+      - AIR:0:-2:0
+      - AIR:0:-1:1
+      - AIR:0:0:1
+      - AIR:0:1:1
+  supernieskonczonamarchewka:
+    material: GOLDEN_CARROT
+    display-name: "&6&lSuper Nieskończona Marchewka"
+    cooldown: 90
+    time: 30
+    scale: 2.0
+    critical-hit-multiplier: 1.05
+  lukkupidyna:
+    display-name: "&4Łuk kupidyna"
+    cooldown: 15
+    chance: 10.0
+    duration: 10
+  arcusmagnus:
+    material: BOW
+    display-name: "&a&lArcus Magnus"
+    damage-series: [0.5, 1.0, 2.0, 4.0, 8.0]
+  rozgotowanakukurydza:
+    material: BLAZE_ROD
+    display-name: "&a&lRozgotowana kukurydza"
+    cooldown: 90
+    radius: 5.0
+    damage: 10.0
+    armor-damage: 30
+  przeterminowanytrunek:
+    material: HONEY_BOTTLE
+    display-name: "&2&lPrzeterminowany trunek"
+    cooldown: 60
+    time: 30
+    area-size: 8.0
+  splescialakanapka:
+    material: POISONOUS_POTATO
+    display-name: "&2&lSpleśniała kanapka"
+    cooldown: 20
+    time: 10
+eventowki-command:
+  gui:
+    title: "§8Przedmioty Eventowe"
+    edit-suffix: " | Edytowanie"
+    saved: "§2\uD83D\uDD31§l §8⁑ §aZawartość GUI została zapisana!"
+  messages:
+    only-players: "§x§F§F§0§0§0§0§l✘ §8⁑ §cTylko gracze mogą używać tej komendy!"
+    player-not-found: "§x§F§F§0§0§0§0§l✘ §8⁑ §cNie ma takiego gracza!"
+    usage-reset: "§x§F§F§0§0§0§0§l\uD83D\uDD31 §8⁑ §cPoprawne użycie: /eventowki resetuj [nick]"
+    help:
+      - ""
+      - "§x§F§F§0§0§0§0§l\uD83D\uDD31 §8⁑ §c/eventowki resetuj <nick>"
+      - "§x§F§F§0§0§0§0§l\uD83D\uDD31 §8⁑ §c/eventowki gui"
+      - "§x§F§F§0§0§0§0§l\uD83D\uDD31 §8⁑ §c/eventowki guiedit"
+      - ""
+  reset:
+    self:
+      title: ""
+      subtitle: "§aPomyślnie zresetowałeś swoje przedmioty eventowe!"
+    others:
+      title: ""
+      subtitle: "§aPomyślnie zresetowano przedmioty eventowe §2{PLAYER}"
+    target:
+      title: ""
+      subtitle: "§2{SENDER} §azresetował twoje przedmioty eventowe!"
+    error:
+      title: ""
+      subtitle: "§cNie ma takiego gracza!"
